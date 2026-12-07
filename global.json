@@ -1,0 +1,553 @@
+{
+    "version": "0.4",
+    "title": "Global Kit Styles",
+    "type": "section",
+    "metadata": {
+        "template_type": "global-styles",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "additional_template_information": [
+            "These are the global theme styles configured through the Elementor Theme Styles area."
+        ],
+        "wp_page_template": "default"
+    },
+    "content": [],
+    "page_settings": {
+        "system_colors": [
+            {
+                "_id": "primary",
+                "title": "Primary",
+                "color": "#E2E7F4"
+            },
+            {
+                "_id": "secondary",
+                "title": "Secondary",
+                "color": "#243A70"
+            },
+            {
+                "_id": "text",
+                "title": "Text",
+                "color": "#B7BBC5"
+            },
+            {
+                "_id": "accent",
+                "title": "Accent",
+                "color": "#4F659C"
+            }
+        ],
+        "custom_colors": [
+            {
+                "_id": "ab4130c",
+                "title": "Mint",
+                "color": "#00C7FF"
+            },
+            {
+                "_id": "7e23d37",
+                "title": "Soft Mint",
+                "color": "#CDEDF6"
+            },
+            {
+                "_id": "f225a58",
+                "title": "Soft Mint 70%",
+                "color": "#CDEDF6B3"
+            },
+            {
+                "_id": "900e89d",
+                "title": "Main Bg",
+                "color": "#0A0A0A"
+            },
+            {
+                "_id": "e90f372",
+                "title": "Variant Bg",
+                "color": "#13161F"
+            },
+            {
+                "_id": "b9305d0",
+                "title": "Border",
+                "color": "#CDEDF61A"
+            },
+            {
+                "_id": "5e761d5",
+                "title": "Transparent",
+                "color": "#00000000"
+            },
+            {
+                "_id": "c372fb6",
+                "title": "Deep Navy Blue",
+                "color": "#212F52"
+            },
+            {
+                "_id": "9b9e537",
+                "title": "Dark Charcoal Blue",
+                "color": "#101521"
+            },
+            {
+                "_id": "d90aea9",
+                "title": "Soft Mint 30%",
+                "color": "#CDEDF64D"
+            }
+        ],
+        "system_typography": [
+            {
+                "_id": "primary",
+                "title": "Primary",
+                "typography_typography": "custom",
+                "typography_font_family": "Orbitron",
+                "typography_font_weight": "600"
+            },
+            {
+                "_id": "secondary",
+                "title": "Secondary",
+                "typography_typography": "custom",
+                "typography_font_family": "Urbanist",
+                "typography_font_weight": "400"
+            },
+            {
+                "_id": "text",
+                "title": "Text",
+                "typography_typography": "custom",
+                "typography_font_family": "Urbanist",
+                "typography_font_weight": "400"
+            },
+            {
+                "_id": "accent",
+                "title": "Accent",
+                "typography_typography": "custom",
+                "typography_font_family": "Orbitron",
+                "typography_font_weight": "500"
+            }
+        ],
+        "custom_typography": [
+            {
+                "_id": "6366920",
+                "title": "Display 1",
+                "typography_typography": "custom",
+                "typography_font_family": "Orbitron",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 250,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "px",
+                    "size": 120,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 84,
+                    "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "c0e08ad",
+                "title": "Display 2",
+                "typography_typography": "custom",
+                "typography_font_family": "Orbitron",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 150,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "px",
+                    "size": 86,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 54,
+                    "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "ab103a8",
+                "title": "Display 3",
+                "typography_typography": "custom",
+                "typography_font_family": "Orbitron",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 100,
+                    "sizes": []
+                },
+                "typography_font_size_tablet": {
+                    "unit": "px",
+                    "size": 76,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 38,
+                    "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "1775146",
+                "title": "H1",
+                "typography_typography": "custom",
+                "typography_font_family": "Orbitron",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 64,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 60,
+                    "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.4,
+                    "sizes": []
+                }
+            },
+            {
+                "typography_typography": "custom",
+                "typography_font_family": "Orbitron",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 64,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 40,
+                    "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.4,
+                    "sizes": []
+                },
+                "_id": "e1db377",
+                "title": "H1B"
+            },
+            {
+                "_id": "584ca4f",
+                "title": "H2",
+                "typography_typography": "custom",
+                "typography_font_family": "Orbitron",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 52,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 50,
+                    "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.4,
+                    "sizes": []
+                }
+            },
+            {
+                "typography_typography": "custom",
+                "typography_font_family": "Orbitron",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 52,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 34,
+                    "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.4,
+                    "sizes": []
+                },
+                "_id": "bc20973",
+                "title": "H2B"
+            },
+            {
+                "_id": "ac8418b",
+                "title": "H3",
+                "typography_typography": "custom",
+                "typography_font_family": "Orbitron",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 42,
+                    "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.4,
+                    "sizes": []
+                }
+            },
+            {
+                "typography_typography": "custom",
+                "typography_font_family": "Orbitron",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 42,
+                    "sizes": []
+                },
+                "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 34,
+                    "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.4,
+                    "sizes": []
+                },
+                "_id": "d73bc9c",
+                "title": "H3B"
+            },
+            {
+                "_id": "bcb725d",
+                "title": "H4",
+                "typography_typography": "custom",
+                "typography_font_family": "Orbitron",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 34,
+                    "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.4,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "5ca2e17",
+                "title": "H5",
+                "typography_typography": "custom",
+                "typography_font_family": "Orbitron",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 24,
+                    "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.4,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "0fa9257",
+                "title": "H6",
+                "typography_typography": "custom",
+                "typography_font_family": "Orbitron",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 20,
+                    "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.4,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "276dc0d",
+                "title": "Quote",
+                "typography_typography": "custom",
+                "typography_font_family": "Orbitron",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.6,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "bfc19fb",
+                "title": "Sub Title",
+                "typography_typography": "custom",
+                "typography_font_family": "Orbitron",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 15,
+                    "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.2,
+                    "sizes": []
+                },
+                "typography_text_transform": "uppercase"
+            },
+            {
+                "_id": "9b6b60f",
+                "title": "Body (L)",
+                "typography_typography": "custom",
+                "typography_font_family": "Urbanist",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.6,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "c7ce8dc",
+                "title": "Body",
+                "typography_typography": "custom",
+                "typography_font_family": "Urbanist",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.6,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "5169385",
+                "title": "Body (S)",
+                "typography_typography": "custom",
+                "typography_font_family": "Urbanist",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 14,
+                    "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.6,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "3805a1f",
+                "title": "Body (XS)",
+                "typography_typography": "custom",
+                "typography_font_family": "Urbanist",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 12,
+                    "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.6,
+                    "sizes": []
+                }
+            },
+            {
+                "_id": "d0a25cc",
+                "title": "Button",
+                "typography_typography": "custom",
+                "typography_font_family": "Orbitron",
+                "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_text_transform": "uppercase",
+                "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.1,
+                    "sizes": []
+                }
+            }
+        ],
+        "default_generic_fonts": "Sans-serif",
+        "body_background_background": "classic",
+        "container_width": {
+            "unit": "px",
+            "size": 1280,
+            "sizes": []
+        },
+        "page_title_selector": "h1.entry-title",
+        "hello_footer_copyright_text": "All rights reserved",
+        "activeItemIndex": 1,
+        "__globals__": {
+            "body_background_color": "globals\/colors?id=900e89d",
+            "body_typography_typography": "globals\/typography?id=c7ce8dc",
+            "body_color": "globals\/colors?id=text",
+            "link_normal_typography_typography": "globals\/typography?id=accent",
+            "h1_typography_typography": "globals\/typography?id=1775146",
+            "h2_typography_typography": "globals\/typography?id=584ca4f",
+            "h3_typography_typography": "globals\/typography?id=ac8418b",
+            "h4_typography_typography": "globals\/typography?id=bcb725d",
+            "h5_typography_typography": "globals\/typography?id=5ca2e17",
+            "h6_typography_typography": "globals\/typography?id=0fa9257",
+            "button_typography_typography": "globals\/typography?id=d0a25cc",
+            "button_text_color": "globals\/colors?id=primary",
+            "button_background_color": "globals\/colors?id=secondary",
+            "button_hover_text_color": "globals\/colors?id=primary",
+            "button_hover_background_color": "globals\/colors?id=accent"
+        },
+        "viewport_md": 768,
+        "viewport_lg": 1025,
+        "button_border_border": "none",
+        "button_border_radius": {
+            "unit": "px",
+            "top": "6",
+            "right": "6",
+            "bottom": "6",
+            "left": "6",
+            "isLinked": true
+        },
+        "button_padding": {
+            "unit": "px",
+            "top": "25",
+            "right": "30",
+            "bottom": "25",
+            "left": "30",
+            "isLinked": false
+        },
+        "colors_enable_styleguide_preview": "yes"
+    }
+}
